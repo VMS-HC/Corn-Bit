@@ -32,6 +32,8 @@
 - 2 Attiny412s!!
 - I/O Expander!
 - Simple programming!
+- Along with easy programming via gpio!
+- And more!!1
 
 
 ### :art: Color Reference
