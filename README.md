@@ -33,7 +33,9 @@
 - I/O Expander!
 - Simple programming!
 - Along with easy programming via gpio!
-- And more!!1
+- And more!!
+
+  This is a cute lil ATTiny412 dev board that includes some punch behind it with a I/O expander and a secondary slave ATTiny412 this is ready to go where ever it needs to go!
 
 
 ### :art: Color Reference
